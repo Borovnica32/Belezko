@@ -1,0 +1,671 @@
+C:\Users\uporabnik\source\repos\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+C:\Users\uporabnik\source\repos\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+C:\Users\uporabnik\source\repos\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+C:\Users\uporabnik\source\repos\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+C:\Users\uporabnik\source\repos\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.SuggestedBindingRedirects.cache
+C:\Users\uporabnik\source\repos\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+C:\Users\uporabnik\source\repos\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+C:\Users\uporabnik\source\repos\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+C:\Users\uporabnik\source\repos\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+C:\Users\uporabnik\source\repos\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+C:\Users\uporabnik\source\repos\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+D:\Mapa za SPTŠ\4R1\NRPA\VS\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+D:\Mapa za SPTŠ\4R1\NRPA\VS\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+D:\Mapa za SPTŠ\4R1\NRPA\VS\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+D:\Mapa za SPTŠ\4R1\NRPA\VS\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+D:\Mapa za SPTŠ\4R1\NRPA\VS\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.SuggestedBindingRedirects.cache
+D:\Mapa za SPTŠ\4R1\NRPA\VS\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+D:\Mapa za SPTŠ\4R1\NRPA\VS\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+D:\Mapa za SPTŠ\4R1\NRPA\VS\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+D:\Mapa za SPTŠ\4R1\NRPA\VS\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+D:\Mapa za SPTŠ\4R1\NRPA\VS\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+D:\Mapa za SPTŠ\4R1\NRPA\VS\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+C:\Users\uporabnik\Desktop\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+C:\Users\uporabnik\Desktop\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+C:\Users\uporabnik\Desktop\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+C:\Users\uporabnik\Desktop\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+C:\Users\uporabnik\Desktop\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.SuggestedBindingRedirects.cache
+C:\Users\uporabnik\Desktop\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+C:\Users\uporabnik\Desktop\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+C:\Users\uporabnik\Desktop\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+C:\Users\uporabnik\Desktop\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+C:\Users\uporabnik\Desktop\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+C:\Users\uporabnik\Desktop\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+D:\SPTS\4R1\NRPA\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+D:\SPTS\4R1\NRPA\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+D:\SPTS\4R1\NRPA\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+D:\SPTS\4R1\NRPA\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+D:\SPTS\4R1\NRPA\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.SuggestedBindingRedirects.cache
+D:\SPTS\4R1\NRPA\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+D:\SPTS\4R1\NRPA\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+D:\SPTS\4R1\NRPA\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+D:\SPTS\4R1\NRPA\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+D:\SPTS\4R1\NRPA\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+D:\SPTS\4R1\NRPA\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+E:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+E:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+E:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+E:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+E:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+E:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+E:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+E:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+E:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+E:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+E:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form2.resources
+E:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form3.resources
+E:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.SuggestedBindingRedirects.cache
+E:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form4.resources
+D:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+D:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+D:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+D:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+D:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+D:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form2.resources
+D:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form3.resources
+D:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form4.resources
+D:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+D:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+D:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+D:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+D:\VSS\PRO1\Vaja12-MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+F:\New folder\VSS\PRO1\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+F:\New folder\VSS\PRO1\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+F:\New folder\VSS\PRO1\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+F:\New folder\VSS\PRO1\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+F:\New folder\VSS\PRO1\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+F:\New folder\VSS\PRO1\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form2.resources
+F:\New folder\VSS\PRO1\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form3.resources
+F:\New folder\VSS\PRO1\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form4.resources
+F:\New folder\VSS\PRO1\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+F:\New folder\VSS\PRO1\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+F:\New folder\VSS\PRO1\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+F:\New folder\VSS\PRO1\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+F:\New folder\VSS\PRO1\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form2.resources
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form3.resources
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form4.resources
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\libSkiaSharp.dylib
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\x86\libSkiaSharp.dll
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\x64\libSkiaSharp.dll
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\arm64\libSkiaSharp.dll
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Database1.mdf
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Database1_log.ldf
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.dll
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.dll
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.dll
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.dll
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.xml
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.pdb
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.xml
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.xml
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.xml
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-M.2E87FA6A.Up2Date
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form5.resources
+C:\Users\marko\Documents\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form6.resources
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\libSkiaSharp.dylib
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\x86\libSkiaSharp.dll
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\x64\libSkiaSharp.dll
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\arm64\libSkiaSharp.dll
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Database1.mdf
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Database1_log.ldf
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.dll
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.dll
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.dll
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.dll
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.dll
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.dll
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.xml
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.xml
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.pdb
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.xml
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.xml
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.xml
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.xml
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form2.resources
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form3.resources
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form4.resources
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form5.resources
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form6.resources
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-M.2E87FA6A.Up2Date
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+G:\VSS\Letnik 2\PRO\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\libSkiaSharp.dylib
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\x86\libSkiaSharp.dll
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\x64\libSkiaSharp.dll
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\arm64\libSkiaSharp.dll
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Database1.mdf
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Database1_log.ldf
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.dll
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.dll
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.dll
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.dll
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.dll
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.dll
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.xml
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.xml
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.pdb
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.xml
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.xml
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.xml
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.xml
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form2.resources
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form3.resources
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form4.resources
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form5.resources
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form6.resources
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-M.2E87FA6A.Up2Date
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+E:\VSS\Letnik 2\PRO 2\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\libSkiaSharp.dylib
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\x86\libSkiaSharp.dll
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\x64\libSkiaSharp.dll
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\arm64\libSkiaSharp.dll
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Database1.mdf
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Database1_log.ldf
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.dll
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.dll
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.dll
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.dll
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.xml
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.pdb
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.xml
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.xml
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.xml
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form2.resources
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form3.resources
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form4.resources
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form5.resources
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form6.resources
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+C:\Users\marko\Desktop\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Prpjektna PRO1 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-M.2E87FA6A.Up2Date
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\libSkiaSharp.dylib
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\x86\libSkiaSharp.dll
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\x64\libSkiaSharp.dll
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\arm64\libSkiaSharp.dll
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Database1.mdf
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Database1_log.ldf
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.dll
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.dll
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.dll
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.dll
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.xml
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.pdb
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.xml
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.xml
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.xml
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form2.resources
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form3.resources
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form4.resources
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form5.resources
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form6.resources
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-M.2E87FA6A.Up2Date
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+C:\Users\marko\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\libSkiaSharp.dylib
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\x86\libSkiaSharp.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\x64\libSkiaSharp.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\arm64\libSkiaSharp.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.pdb
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form2.resources
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form3.resources
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form4.resources
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form6.resources
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-M.2E87FA6A.Up2Date
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.Core.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.SecurityToken.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\DnsClient.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SharpCompress.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Snappier.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Security.AccessControl.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Text.Encoding.CodePages.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\ZstdSharp.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.Core.pdb
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.Core.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.SecurityToken.pdb
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.SecurityToken.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\DnsClient.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Snappier.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Security.AccessControl.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Text.Encoding.CodePages.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form7.resources
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\libSkiaSharp.dylib
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\x86\libSkiaSharp.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\x64\libSkiaSharp.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\arm64\libSkiaSharp.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\mongocrypt.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.Core.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.SecurityToken.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\DnsClient.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\MongoDB.Bson.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\MongoDB.Driver.Core.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\MongoDB.Driver.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\MongoDB.Libmongocrypt.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SharpCompress.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Snappier.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Security.AccessControl.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Text.Encoding.CodePages.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\ZstdSharp.dll
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.Core.pdb
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.Core.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.SecurityToken.pdb
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.SecurityToken.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\DnsClient.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\MongoDB.Bson.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\MongoDB.Driver.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\MongoDB.Driver.Core.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\MongoDB.Libmongocrypt.pdb
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.pdb
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Snappier.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Security.AccessControl.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Text.Encoding.CodePages.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.SuggestedBindingRedirects.cache
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form2.resources
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form3.resources
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form4.resources
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form5.resources
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form6.resources
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form7.resources
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CopyComplete
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+C:\Users\uporabnik\Desktop\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\libSkiaSharp.dylib
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\x86\libSkiaSharp.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\x64\libSkiaSharp.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\arm64\libSkiaSharp.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.Core.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.SecurityToken.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\DnsClient.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Win32.Registry.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SharpCompress.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Snappier.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Security.AccessControl.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Security.Principal.Windows.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Text.Encoding.CodePages.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\ZstdSharp.dll
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.Core.pdb
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.Core.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.SecurityToken.pdb
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.SecurityToken.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\DnsClient.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Win32.Registry.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.pdb
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Snappier.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Security.AccessControl.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Security.Principal.Windows.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Text.Encoding.CodePages.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.SuggestedBindingRedirects.cache
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form2.resources
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form3.resources
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form4.resources
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form6.resources
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form7.resources
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CopyComplete
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+D:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form8.resources
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\libSkiaSharp.dylib
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\x86\libSkiaSharp.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\x64\libSkiaSharp.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\arm64\libSkiaSharp.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.Core.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.SecurityToken.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\DnsClient.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Win32.Registry.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SharpCompress.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Snappier.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Security.AccessControl.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Security.Principal.Windows.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Text.Encoding.CodePages.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Threading.Tasks.Extensions.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\ZstdSharp.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.Core.pdb
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.Core.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.SecurityToken.pdb
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\AWSSDK.SecurityToken.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\DnsClient.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Microsoft.Win32.Registry.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.pdb
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\SkiaSharp.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\Snappier.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Buffers.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Memory.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Security.AccessControl.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Security.Principal.Windows.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Text.Encoding.CodePages.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.Threading.Tasks.Extensions.xml
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form2.resources
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form3.resources
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form4.resources
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form6.resources
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form7.resources
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form8.resources
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-M.2E87FA6A.Up2Date
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.CodeDom.dll
+E:\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.CodeDom.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.CodeDom.dll
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\bin\Debug\System.CodeDom.xml
+C:\Users\marko\Documents\Projektna PRO2 MarkoZver\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form8.resources
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\libSkiaSharp.dylib
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\x86\libSkiaSharp.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\x64\libSkiaSharp.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\arm64\libSkiaSharp.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\AWSSDK.Core.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\AWSSDK.SecurityToken.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\DnsClient.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\SharpCompress.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\SkiaSharp.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Snappier.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Buffers.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.CodeDom.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Memory.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Security.AccessControl.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Text.Encoding.CodePages.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\ZstdSharp.dll
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\AWSSDK.Core.pdb
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\AWSSDK.Core.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\AWSSDK.SecurityToken.pdb
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\AWSSDK.SecurityToken.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\DnsClient.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\iTextSharp.LGPLv2.Core.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\SkiaSharp.pdb
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\SkiaSharp.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Snappier.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Buffers.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.CodeDom.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Memory.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Security.AccessControl.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Text.Encoding.CodePages.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form2.resources
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form3.resources
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form4.resources
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form6.resources
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form7.resources
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form8.resources
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12-M.2E87FA6A.Up2Date
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+C:\Users\marko\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe.config
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.exe
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Vaja12-MarkoZver.pdb
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\itextsharp.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\itextsharp.xmlworker.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Buffers.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.CodeDom.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.IO.Pipelines.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Memory.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Security.AccessControl.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Text.Encoding.CodePages.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Text.Json.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\ZstdSharp.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.ValueTuple.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\itextsharp.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Buffers.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.CodeDom.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.IO.Pipelines.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Memory.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Security.AccessControl.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Text.Encoding.CodePages.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Text.Json.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.AssemblyReference.cache
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe.config
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form1.resources
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form2.resources
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form3.resources
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form4.resources
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form6.resources
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form7.resources
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Form8.resources
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12_MarkoZver.Properties.Resources.resources
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.GenerateResource.cache
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.csproj.CoreCompileInputs.cache
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12-M.2E87FA6A.Up2Date
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.exe
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\obj\Debug\Vaja12-MarkoZver.pdb
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\libHarfBuzzSharp.dylib
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\x86\libHarfBuzzSharp.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\x64\libHarfBuzzSharp.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\arm64\libHarfBuzzSharp.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\libSkiaSharp.dylib
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\x86\libSkiaSharp.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\x64\libSkiaSharp.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\arm64\libSkiaSharp.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\HarfBuzzSharp.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Microsoft.Bcl.Numerics.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\SkiaSharp.dll
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\HarfBuzzSharp.pdb
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\HarfBuzzSharp.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\Microsoft.Bcl.Numerics.xml
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\SkiaSharp.pdb
+C:\Users\zverm\Documents\Belezko\Vaja12-MarkoZver\bin\Debug\SkiaSharp.xml

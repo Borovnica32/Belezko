@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.32112.339
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vaja12-MarkoZver", "Vaja12-MarkoZver\Vaja12-MarkoZver.csproj", "{90FCC2AC-39BA-4EF2-A29A-50CA5FDCD67B}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Installer_2.0", "Installer_2.0\Installer_2.0.vdproj", "{621325FC-393B-4652-A600-1780587E379D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{90FCC2AC-39BA-4EF2-A29A-50CA5FDCD67B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90FCC2AC-39BA-4EF2-A29A-50CA5FDCD67B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90FCC2AC-39BA-4EF2-A29A-50CA5FDCD67B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90FCC2AC-39BA-4EF2-A29A-50CA5FDCD67B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{621325FC-393B-4652-A600-1780587E379D}.Debug|Any CPU.ActiveCfg = Debug
+		{621325FC-393B-4652-A600-1780587E379D}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A279AA7D-0162-4676-946D-E870043AC0A8}
+	EndGlobalSection
+EndGlobal
