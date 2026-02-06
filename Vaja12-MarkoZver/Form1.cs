@@ -13,8 +13,6 @@ using System.Diagnostics;               // Omogoča uporabo funkcionalnosti za d
 using System.Text;
 using iTextSharp.tool.xml;
 
-
-
 namespace Vaja12_MarkoZver
 {
     // Glavni obrazec, ki predstavlja uporabniški vmesnik (Form1)

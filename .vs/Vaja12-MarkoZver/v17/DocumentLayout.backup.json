@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\zverm\\Documents\\Belezko\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{90FCC2AC-39BA-4EF2-A29A-50CA5FDCD67B}|Vaja12-MarkoZver\\Vaja12-MarkoZver.csproj|c:\\users\\zverm\\documents\\belezko\\vaja12-markozver\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{90FCC2AC-39BA-4EF2-A29A-50CA5FDCD67B}|Vaja12-MarkoZver\\Vaja12-MarkoZver.csproj|solutionrelative:vaja12-markozver\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{90FCC2AC-39BA-4EF2-A29A-50CA5FDCD67B}|Vaja12-MarkoZver\\Vaja12-MarkoZver.csproj|C:\\Users\\zverm\\Documents\\Belezko\\vaja12-markozver\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90FCC2AC-39BA-4EF2-A29A-50CA5FDCD67B}|Vaja12-MarkoZver\\Vaja12-MarkoZver.csproj|solutionrelative:vaja12-markozver\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90FCC2AC-39BA-4EF2-A29A-50CA5FDCD67B}|Vaja12-MarkoZver\\Vaja12-MarkoZver.csproj|c:\\users\\zverm\\documents\\belezko\\vaja12-markozver\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{90FCC2AC-39BA-4EF2-A29A-50CA5FDCD67B}|Vaja12-MarkoZver\\Vaja12-MarkoZver.csproj|solutionrelative:vaja12-markozver\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{90FCC2AC-39BA-4EF2-A29A-50CA5FDCD67B}|Vaja12-MarkoZver\\Vaja12-MarkoZver.csproj|C:\\Users\\zverm\\Documents\\Belezko\\vaja12-markozver\\rtftohtmlconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -26,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
@@ -42,13 +42,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\zverm\\Documents\\Belezko\\Vaja12-MarkoZver\\Form1.cs",
               "RelativeDocumentMoniker": "Vaja12-MarkoZver\\Form1.cs",
               "ToolTip": "C:\\Users\\zverm\\Documents\\Belezko\\Vaja12-MarkoZver\\Form1.cs",
               "RelativeToolTip": "Vaja12-MarkoZver\\Form1.cs",
-              "ViewState": "AgIAAJ4DAAAAAAAAAADwv3wDAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAA0CAAAAAAAAAAAIwFQCAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-15T08:00:15.083Z",
               "EditorCaption": ""
@@ -68,7 +68,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\zverm\\Documents\\Belezko\\Vaja12-MarkoZver\\Form1.cs",
               "RelativeDocumentMoniker": "Vaja12-MarkoZver\\Form1.cs",
